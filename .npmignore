@@ -1,0 +1,26 @@
+# Source and example app are not published.
+src/
+example/
+
+# Tests and local configs
+*.test.*
+tsconfig*.json
+vite.config.ts
+vite.lib.config.ts
+vitest.config.ts
+AGENTS.md
+
+# Build and package manager noise
+dist-demo/
+coverage/
+node_modules/
+*.tsbuildinfo
+*.log
+
+# Local environment and editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
