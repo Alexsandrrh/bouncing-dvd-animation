@@ -6,5 +6,5 @@ export {
   DEFAULT_LOGO_WIDTH,
   DEFAULT_SPEED,
 } from './lib/constants';
-export { BouncingDVDAnimation } from './components/BouncingDVDAnimation';
-export type { BouncingDVDAnimationProps } from './lib/types';
+export { BouncingDVDAnimation } from './components/bouncing-dvd-animation';
+export type { BouncingDVDAnimationProps } from './components/bouncing-dvd-animation';

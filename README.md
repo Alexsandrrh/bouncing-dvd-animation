@@ -2,7 +2,7 @@
 
 Reusable React + TypeScript library for a smooth DVD screensaver-style animation.
 
-Russian documentation: [README.ru.md](README.ru.md)
+Russian documentation: [docs/translations/README.ru-RU.md](docs/translations/README.ru-RU.md)
 
 The component renders a logo that continuously moves inside its parent container, bounces from the edges, changes color on collisions, and can speed up smoothly when the pointer hovers over it. It uses `requestAnimationFrame` for frame-by-frame physics and does not require an animation library.
 

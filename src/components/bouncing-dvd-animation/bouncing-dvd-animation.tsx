@@ -5,15 +5,35 @@ import {
   DEFAULT_LOGO_COLORS,
   DEFAULT_LOGO_WIDTH,
 } from '@lib/constants';
-import type { BouncingDVDAnimationProps } from '../../lib/types';
-import { DefaultDVDLogo } from '@components/BouncingDVDAnimation/DefaultDVDLogo';
-import './BouncingDVDAnimation.css';
+import { DefaultDVDLogo } from '@components/bouncing-dvd-animation/default-dvd-logo';
+import './bouncing-dvd-animation.css';
 
 const ROOT_CLASS_NAME = 'bouncing-dvd-animation';
 const LOGO_CLASS_NAME = 'bouncing-dvd-animation__logo';
 const IMAGE_LOGO_CLASS_NAME =
   'bouncing-dvd-animation__logo bouncing-dvd-animation__logo--image';
 const IMAGE_CLASS_NAME = 'bouncing-dvd-animation__image';
+
+export type BouncingDVDAnimationProps = {
+  /** Дополнительный CSS-класс корневого контейнера. */
+  className?: string;
+  /** Палитра дефолтного DVD-логотипа, переключается при столкновениях. */
+  colors?: readonly string[];
+  /** Множитель скорости при наведении. Значение 1 отключает ускорение. */
+  hoverSpeedMultiplier?: number;
+  /** Alt-текст пользовательской картинки. */
+  imageAlt?: string;
+  /** URL пользовательской картинки. Если не задан, используется дефолтный DVD-логотип. */
+  imageSrc?: string;
+  /** Доступное имя дефолтного DVD-логотипа. */
+  label?: string;
+  /** Ширина логотипа в пикселях. */
+  logoWidth?: number;
+  /** Базовая скорость движения в пикселях в секунду. */
+  speed?: number;
+  /** Inline-стили корневого контейнера. */
+  style?: CSSProperties;
+};
 
 export function BouncingDVDAnimation({
   className,

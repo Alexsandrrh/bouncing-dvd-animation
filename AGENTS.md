@@ -25,10 +25,10 @@
 ## Структура
 
 - `src/index.ts` — публичный entry point библиотеки.
-- `src/components/BouncingDVDAnimation/` — React-компоненты и CSS.
+- `src/components/bouncing-dvd-animation/` — React-компоненты и CSS.
 - `src/hooks/useBouncingAnimation.ts` — DOM/RAF-логика анимации.
 - `src/lib/physics.ts` — чистая физика движения, столкновений и hover-ускорения.
-- `src/lib/types.ts` — публичные и внутренние типы.
+- `src/lib/types.ts` — внутренние типы физики и RAF-логики.
 - `src/lib/constants.ts` — дефолтные значения и константы.
 - `src/lib/physics.test.ts` — unit-тесты физики.
 - `example/` — отдельное demo-приложение для локальной проверки и примеров.
@@ -55,9 +55,9 @@
 - React и ReactDOM должны оставаться в `peerDependencies`; не бандлить их внутрь библиотеки.
 - Логику движения, столкновений и вычисления скорости держать в чистых функциях в `src/lib/physics.ts`.
 - DOM-измерения, `ResizeObserver`, pointer events и `requestAnimationFrame` держать в `useBouncingAnimation`.
-- Визуальные изменения компонента держать в `src/components/BouncingDVDAnimation/`.
+- Визуальные изменения компонента держать в `src/components/bouncing-dvd-animation/`.
 - Не смешивать demo-логику с библиотечной логикой.
-- При изменении публичных props обновлять `BouncingDVDAnimationProps` и README.
+- При изменении публичных props обновлять `BouncingDVDAnimationProps` в `bouncing-dvd-animation.tsx` и README.
 - При изменении физики добавлять или обновлять тесты.
 
 ## Команды проверки
@@ -96,13 +96,14 @@ npm pack --dry-run
 - Не вызывать layout thrashing в каждом кадре. Измерения размеров делать через `ResizeObserver` или при изменениях контейнера.
 - Для движения использовать `transform: translate3d(...)`, а не изменение `top`/`left` в каждом кадре.
 - CSS-классы компонента должны сохранять префикс `bouncing-dvd-animation`.
+- Имена папок и файлов компонентов должны быть в kebab-case. Имена React-компонентов и TypeScript-типов остаются в PascalCase.
 
 ## Документация
 
 Документация разделена по языкам:
 
 - `README.md` — английская документация по умолчанию.
-- `README.ru.md` — русская документация.
+- `docs/translations/README.ru-RU.md` — русская документация.
 
 Русскую документацию нельзя удалять. При изменении публичного API или поведения компонента обновлять оба файла.
 

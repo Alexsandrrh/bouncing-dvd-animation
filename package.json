@@ -16,7 +16,7 @@
   },
   "files": [
     "dist",
-    "README.ru.md"
+    "docs/translations/README.ru-RU.md"
   ],
   "sideEffects": [
     "**/*.css"
